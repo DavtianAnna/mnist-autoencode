@@ -15,11 +15,12 @@ The objective is to compress handwritten digit images into a low-dimensional lat
 
 ---
 
+```
 ## 📂 Repository Structure
 ├── Untitled.ipynb         # Main Jupyter notebook with model code and experiments
 └── README.md              # Project documentation
 
-
+```
 ---
 
 ## ⚙️ Installation
